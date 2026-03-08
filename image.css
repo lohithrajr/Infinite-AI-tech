@@ -1,0 +1,13 @@
+.hero img {
+
+    transition: 0.4s;
+    cursor: pointer;
+
+}
+
+.hero img:hover {
+
+    transform: scale(1.05);
+    filter: drop-shadow(0 0 25px #00ffff);
+
+}
